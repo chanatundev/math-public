@@ -1,0 +1,10 @@
+WOWII392e
+Copyright 2026 chanatundev
+
+This product includes definitions and a statement adapted from google-deepmind/formal-conjectures
+(https://github.com/google-deepmind/formal-conjectures), Copyright 2025-2026 The Formal
+Conjectures Authors, licensed under the Apache License, Version 2.0.
+
+WOWII392e/Arms3.lean adapts the graph and the block-counting argument of
+ronak14p/wowii-392e-lean (https://github.com/ronak14p/wowii-392e-lean, commit 6f8839e),
+Copyright 2026 Ronak Patel (Avon Labs), licensed under the Apache License, Version 2.0.
