@@ -1,6 +1,6 @@
 /-
 Copyright 2026 Ronak Patel (Avon Labs)
-Modifications copyright 2026 chanatundev.
+Modifications copyright 2026 chanatunbuilds.
 SPDX-License-Identifier: Apache-2.0
 
 The graph and the block-counting argument below follow Ronak Patel's formalization

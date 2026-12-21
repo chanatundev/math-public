@@ -1,6 +1,6 @@
 /-
 Copyright 2025-2026 The Formal Conjectures Authors.
-Modifications copyright 2026 chanatundev.
+Modifications copyright 2026 chanatunbuilds.
 SPDX-License-Identifier: Apache-2.0
 -/
 module

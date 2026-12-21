@@ -17,10 +17,10 @@ project:
     the register reviewed it on 14 December 2026. Checked against GitHub, Palomar,
     formal-conjectures and the register on 2026-12-19.
   authors:
-    - "chanatundev"
+    - "chanatunbuilds"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "chanatundev"
+    - "chanatunbuilds"
 
 classification:
   arxiv: ["math.CO"]
